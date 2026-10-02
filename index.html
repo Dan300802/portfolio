@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de Koffi Mensan Daniel Vodjogbe — Réseaux, Cybersécurité & Développement. Lomé, Togo.">
+  <title>Daniel Vodjogbe — Réseaux & Cybersécurité</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="cursor"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#" class="nav-logo">DV<em>.</em></a>
+    <ul class="nav-links">
+      <li><a href="#competences">Compétences</a></li>
+      <li><a href="#projets">Projets</a></li>
+      <li><a href="#formation">Formation</a></li>
+      <li><a href="#cv">CV</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <div class="nav-status"><div class="status-dot"></div>DISPONIBLE · LOMÉ TG</div>
+      <button class="theme-toggle" id="theme-toggle" title="Mode clair/sombre">
+        <span class="icon-dark">🌙</span><span class="icon-light">☀️</span>
+      </button>
+      <button class="nav-hamburger" id="nav-hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MENU MOBILE -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#competences">Compétences</a>
+    <a href="#projets">Projets</a>
+    <a href="#formation">Formation</a>
+    <a href="#cv">Télécharger CV</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- HERO -->
+  <div class="hero-wrap">
+    <div class="hero-left">
+      <div class="hero-index"><span></span>Koffi Mensan Daniel Vodjogbe</div>
+      <h1 class="hero-name">
+        DANIEL
+        <span class="accent-line">VODJOGBE</span>
+      </h1>
+      <p class="hero-role"><span id="typewriter">Réseaux & Télécommunications</span></p>
+      <p class="hero-desc">
+        Titulaire d'une Licence en Réseaux Informatiques &amp; Télécommunications (promotion 2026), passionné par la cybersécurité et l'administration systèmes. Je construis, sécurise et optimise les architectures informatiques — avec rigueur et curiosité.
+      </p>
+      <div class="hero-actions">
+        <a href="#projets" class="btn-main">Mes projets <span class="arrow">↗</span></a>
+        <a href="#cv" class="btn-outline">⬇ Télécharger CV</a>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div>
+        <div class="photo-label">Profil</div>
+        <div class="photo-frame">
+          <img src="D.jpeg" alt="Photo de Koffi Mensan Daniel Vodjogbe" class="photo">
+        </div>
+      </div>
+      <div class="hero-stats-side">
+        <div class="stat-side">
+          <span class="n" data-count="11" data-suffix="+">0</span>
+          <span class="l">Projets réalisés</span>
+        </div>
+        <div class="stat-side">
+          <span class="n" data-count="3">0</span>
+          <span class="l">Années formation</span>
+        </div>
+        <div class="stat-side">
+          <span class="n" data-count="3">0</span>
+          <span class="l">Certifications Cisco</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="h-rule"></div>
+
+  <!-- COMPÉTENCES -->
+  <section id="competences" class="section">
+    <div class="section-header reveal">
+      <div class="section-num"></div>
+      <div>
+        <div class="section-tag">// expertise</div>
+        <h2 class="section-title">Compétences<br>techniques</h2>
+        <p class="section-sub">Stack acquise par les études et des projets concrets.</p>
+      </div>
+    </div>
+    <div class="skills-layout">
+      <div class="skill-cat reveal">
+        <div class="skill-cat-head">
+          <div class="skill-cat-icon">🌐</div>
+          <div class="skill-cat-name">Réseaux & Infrastructure</div>
+        </div>
+        <div class="skill-tags">
+          <span class="skill-tag">Configuration IP</span><span class="skill-tag">VLAN</span>
+          <span class="skill-tag">Routage</span><span class="skill-tag">Cisco Packet Tracer</span>
+          <span class="skill-tag">Wireshark</span><span class="skill-tag">TACACS+</span>
+          <span class="skill-tag">PacketFence (NAC)</span><span class="skill-tag">Port Knocking</span>
+          <span class="skill-tag">GSM / Arduino</span>
+        </div>
+      </div>
+      <div class="skill-cat reveal">
+        <div class="skill-cat-head">
+          <div class="skill-cat-icon">🔒</div>
+          <div class="skill-cat-name">Cybersécurité</div>
+        </div>
+        <div class="skill-tags">
+          <span class="skill-tag">Analyse SOC</span><span class="skill-tag">Pentest (débutant)</span>
+          <span class="skill-tag">CTF</span><span class="skill-tag">IDS / IPS</span>
+          <span class="skill-tag">Nmap</span><span class="skill-tag">Burp Suite</span>
+          <span class="skill-tag">Aircrack-ng</span>
+        </div>
+      </div>
+      <div class="skill-cat reveal">
+        <div class="skill-cat-head">
+          <div class="skill-cat-icon">🖥</div>
+          <div class="skill-cat-name">Administration Systèmes</div>
+        </div>
+        <div class="skill-tags">
+          <span class="skill-tag">Windows Server</span><span class="skill-tag">Active Directory</span>
+          <span class="skill-tag">GPO · DNS · DHCP</span><span class="skill-tag">RSAT</span>
+          <span class="skill-tag">Linux Ubuntu / Debian</span>
+          <span class="skill-tag">VirtualBox · VMware · Hyper-V</span>
+          <span class="skill-tag">Scripting Bash</span>
+        </div>
+      </div>
+      <div class="skill-cat reveal">
+        <div class="skill-cat-head">
+          <div class="skill-cat-icon">💻</div>
+          <div class="skill-cat-name">Développement</div>
+        </div>
+        <div class="skill-tags">
+          <span class="skill-tag">Java · Swing · JavaFX</span><span class="skill-tag">PHP · Laravel</span>
+          <span class="skill-tag">HTML · CSS · JS</span><span class="skill-tag">Bootstrap</span>
+          <span class="skill-tag">MySQL · JDBC</span><span class="skill-tag">Python</span>
+          <span class="skill-tag">Flutter</span><span class="skill-tag">Git</span>
+          <span class="skill-tag">Arduino (C)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="h-rule"></div>
+
+  <!-- PROJETS -->
+  <section id="projets" class="section">
+    <div class="section-header reveal">
+      <div class="section-num"></div>
+      <div>
+        <div class="section-tag">// réalisations</div>
+        <h2 class="section-title">Projets clés</h2>
+        <p class="section-sub">Sécurité réseau, télécoms, systèmes & développement applicatif.</p>
+      </div>
+    </div>
+    <div class="projects-list">
+
+      <div class="project-item reveal">
+        <div class="project-num">01</div>
+        <div>
+          <h3 class="project-title">Guide de l'UCAO — Assistant IA par SMS via GSM sans Internet</h3>
+          <p class="project-desc">Projet télécom innovant : un assistant intelligent accessible par SMS via le réseau GSM, sans connexion Internet. Basé sur Arduino, il répond aux questions des étudiants depuis un traitement local. Conçu pour les zones à faible connectivité.</p>
+          <div class="project-techs"><span class="project-tech">Arduino (C)</span><span class="project-tech">GSM / SMS</span><span class="project-tech">IA embarquée</span><span class="project-tech">Télécoms</span></div>
+        </div>
+        <div class="project-arrow">↗</div>
+      </div>
+
+      <div class="project-item reveal">
+        <div class="project-num">02</div>
+        <div>
+          <h3 class="project-title">Diagnostic comparatif de couverture mobile — Yas vs Moov à Sanguéra</h3>
+          <p class="project-desc">Étude de terrain sur la qualité de couverture des deux opérateurs mobiles togolais dans la zone de Sanguéra. Mesures de signal, cartographie comparative et recommandations d'amélioration.</p>
+          <div class="project-techs"><span class="project-tech">Mesure RF</span><span class="project-tech">Cartographie</span><span class="project-tech">Analyse réseau</span><span class="project-tech">Télécoms</span></div>
+        </div>
+        <div class="project-arrow">↗</div>
+      </div>
+
+      <div class="project-item reveal">
+        <div class="project-num">03</div>
+        <div>
+          <h3 class="project-title">Contrôle d'accès réseau par PacketFence</h3>
+          <p class="project-desc">Déploiement d'une solution NAC avec PacketFence pour sécuriser l'accès au réseau local. Gestion des appareils, authentification, isolation des hôtes non conformes et supervision centralisée.</p>
+          <div class="project-techs"><span class="project-tech">PacketFence</span><span class="project-tech">NAC</span><span class="project-tech">Linux</span><span class="project-tech">VLAN</span></div>
+        </div>
+        <div class="project-arrow">↗</div>
+      </div>
+
+      <div class="project-item reveal">
+        <div class="project-num">04</div>
+        <div>
+          <h3 class="project-title">Port Knocking — Sécurisation dynamique des ports</h3>
+          <p class="project-desc">Mise en place d'un mécanisme de port knocking pour dissimuler les ports SSH. Le pare-feu n'ouvre les ports qu'après une séquence secrète de connexions, réduisant la surface d'attaque.</p>
+          <div class="project-techs"><span class="project-tech">Linux / iptables</span><span class="project-tech">Knockd</span><span class="project-tech">SSH</span><span class="project-tech">Sécurité réseau</span></div>
+        </div>
+        <div class="project-arrow">↗</div>
+      </div>
+
+      <div class="project-item reveal">
+        <div class="project-num">05</div>
+        <div>
+          <h3 class="project-title">Test de robustesse Wi-Fi avec Aircrack-ng</h3>
+          <p class="project-desc">Test de pénétration éthique pour évaluer la solidité des mots de passe WPA/WPA2. Capture de handshakes, attaque par dictionnaire et recommandations de durcissement.</p>
+          <div class="project-techs"><span class="project-tech">Aircrack-ng</span><span class="project-tech">Kali Linux</span><span class="project-tech">WPA/WPA2</span><span class="project-tech">Pentest</span></div>
+        </div>
+        <div class="project-arrow">↗</div>
+      </div>
+
+      <div class="project-item reveal">
+        <div class="project-num">06</div>
+        <div>
+          <h3 class="project-title">Application Bash — Gestion des bulletins étudiants</h3>
+          <p class="project-desc">Script shell complet pour automatiser la gestion des notes et bulletins. Saisie des notes, calcul des moyennes, génération de bulletins formatés et archivage en ligne de commande Linux.</p>
+          <div class="project-techs"><span class="project-tech">Bash / Shell</span><span class="project-tech">Linux</span><span class="project-tech">Scripting</span></div>
+        </div>
+        <div class="project-arrow">↗</div>
+      </div>
+
+      <div class="project-item reveal">
+        <div class="project-num">07</div>
+        <div>
+          <h3 class="project-title">Déploiement RSAT — Administration distante Active Directory</h3>
+          <p class="project-desc">Installation et configuration des outils RSAT pour administrer un contrôleur de domaine Active Directory à distance. Gestion des utilisateurs, GPO et services AD.</p>
+          <div class="project-techs"><span class="project-tech">Windows Server</span><span class="project-tech">RSAT</span><span class="project-tech">Active Directory</span><span class="project-tech">GPO</span></div>
+        </div>
+        <div class="project-arrow">↗</div>
+      </div>
+
+      <div class="project-item reveal">
+        <div class="project-num">08</div>
+        <div>
+          <h3 class="project-title">Authentification centralisée via TACACS+</h3>
+          <p class="project-desc">Configuration d'un serveur TACACS+ pour sécuriser l'accès aux équipements réseau Cisco. Contrôle d'accès centralisé et traçabilité des connexions réseau.</p>
+          <div class="project-techs"><span class="project-tech">Cisco IOS</span><span class="project-tech">TACACS+</span><span class="project-tech">Linux</span></div>
+        </div>
+        <div class="project-arrow">↗</div>
+      </div>
+
+      <div class="project-item reveal">
+        <div class="project-num">09</div>
+        <div>
+          <h3 class="project-title">Application de gestion de quincaillerie & salle de sport</h3>
+          <p class="project-desc">Application desktop Java pour la gestion des stocks, ventes, abonnements clients et paiements. Interface intuitive avec base de données MySQL.</p>
+          <div class="project-techs"><span class="project-tech">Java Swing/JavaFX</span><span class="project-tech">MySQL</span><span class="project-tech">JDBC</span></div>
+        </div>
+        <div class="project-arrow">↗</div>
+      </div>
+
+      <div class="project-item reveal">
+        <div class="project-num">10</div>
+        <div>
+          <h3 class="project-title">Gestion de factures d'eau et d'électricité</h3>
+          <p class="project-desc">Application web de facturation avec calcul automatique des montants et export PDF des factures.</p>
+          <div class="project-techs"><span class="project-tech">HTML</span><span class="project-tech">CSS</span><span class="project-tech">JavaScript</span></div>
+        </div>
+        <div class="project-arrow">↗</div>
+      </div>
+
+      <div class="project-item reveal">
+        <div class="project-num">11</div>
+        <div>
+          <h3 class="project-title">Générateur de devis pour artisans</h3>
+          <p class="project-desc">Outil web permettant aux électriciens, maçons et artisans de créer rapidement des devis personnalisés avec calcul des coûts et export PDF.</p>
+          <div class="project-techs"><span class="project-tech">HTML</span><span class="project-tech">CSS</span><span class="project-tech">JavaScript</span></div>
+        </div>
+        <div class="project-arrow">↗</div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="h-rule"></div>
+
+  <!-- FORMATION -->
+  <section id="formation" class="section">
+    <div class="section-header reveal">
+      <div class="section-num"></div>
+      <div>
+        <div class="section-tag">// parcours</div>
+        <h2 class="section-title">Formation &<br>Certifications</h2>
+        <p class="section-sub">Un apprentissage continu, orienté pratique.</p>
+      </div>
+    </div>
+
+    <div class="formation-grid">
+      <div class="formation-item reveal">
+         <div class="formation-date cert">Septembre 2026</div>
+        <h3 class="formation-degree">Fortinet NSE 3– FortiGate 7.6 Operator Self-Paced</h3>
+        <p class="formation-school">Fortinet Training Institute</p>
+        <div class="cert-thumb-wrap">
+          <img class="cert-preview" src="fortinet-nse-3-certified-in-cybersecurity.1.png" alt="fortinet-nse-3-certified-in-cybersecurity.1">
+        </div>
+      </div>
+       <div class="formation-item reveal">
+         <div class="formation-date cert">Septembre 2026</div>
+        <h3 class="formation-degree"> Introduction to Next Generation Firewall 1.0</h3>
+        <p class="formation-school">Fortinet Training Institute</p>
+        <div class="cert-thumb-wrap">
+          <img class="cert-preview" src="fortinet-nse-2-certified-in-cybersecurity.1.png" alt="fortinet-nse-2-certified-in-cybersecurity.1">
+        </div>
+      </div>
+       <div class="formation-item reveal">
+         <div class="formation-date cert">Septembre 2026</div>
+        <h3 class="formation-degree">  Cybersecurity and Cloud Fundamentals 1.0</h3>
+        <p class="formation-school">Fortinet Training Institute</p>
+        <div class="cert-thumb-wrap">
+          <img class="cert-preview" src="fortinet-nse-1-certified-in-cybersecurity.png" alt="fortinet-nse-1-certified-in-cybersecurity">
+        </div>
+      </div>
+      <div class="formation-item reveal">
+        <div class="formation-date cert">Juillet 2025</div>
+        <h3 class="formation-degree">Introduction to Cybersecurity</h3>
+        <p class="formation-school">Cisco Networking Academy</p>
+        <div class="cert-thumb-wrap">
+          <img class="cert-preview" src="cert1png.png" alt="Certificat Cisco Introduction à la cybersécurité">
+        </div>
+      </div>
+      <div class="formation-item reveal">
+        <div class="formation-date cert">Fév. 2026</div>
+        <h3 class="formation-degree">Notions de base sur les réseaux</h3>
+        <p class="formation-school">Cisco Networking Academy</p>
+        <div class="cert-thumb-wrap">
+          <img class="cert-preview" src="cert2.png" alt="Certificat Cisco Notions de base sur les réseaux">
+        </div>
+      </div>
+      <div class="formation-item reveal">
+        <div class="formation-date cert">Juillet 2026</div>
+        <h3 class="formation-degree">Équipements réseau et Configuration de base</h3>
+        <p class="formation-school">Cisco Networking Academy</p>
+        <div class="cert-thumb-wrap">
+          <img class="cert-preview" src="C.png" alt="Certificat Cisco Notions de base sur les réseaux">
+        </div>
+      </div>
+      <div class="formation-item reveal">
+        <div class="formation-date cert">Juillet 2026</div>
+        <h3 class="formation-degree">Informatique et Internet (Programme FORCE-N)</h3>
+        <p class="formation-school">Université Numérique Cheikh Hamidou Kâne · Mastercard Foundation</p>
+         <div class="cert-thumb-wrap">
+          <img class="cert-preview" src="ForceN.png" alt="ForceN">
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Langues + Intérêts -->
+    <div class="langs-grid">
+      <div class="formation-item reveal">
+        <div class="extra-label">Langues</div>
+        <div class="lang-row">
+          <span class="lang-name">Français</span>
+          <div class="lang-bar high"></div>
+          <span class="lang-level">Courant</span>
+        </div>
+        <div class="lang-row" style="margin-top:0.6rem;">
+          <span class="lang-name">Anglais</span>
+          <div class="lang-bar mid" style="width:65%;"></div>
+          <span class="lang-level">Intermédiaire</span>
+        </div>
+      </div>
+      <div class="formation-item reveal">
+        <div class="extra-label">Intérêts</div>
+        <div class="interest-tags">
+          <span class="interest-tag">⚽ Football</span>
+          <span class="interest-tag">🎵 Musique</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="h-rule"></div>
+
+  <!-- CV DOWNLOAD -->
+  <section id="cv" style="padding:0;">
+    <div class="cv-section reveal">
+      <div>
+        <div class="cv-label">// curriculum vitae</div>
+        <h2 class="cv-title">Télécharger mon CV</h2>
+        <p class="cv-desc">
+          Mon parcours complet, mes compétences et projets en version PDF<br>
+          — prêt à partager avec vos recruteurs.
+        </p>
+      </div>
+      <a href="CV_VODJOGBE_Daniel.pdf" download class="btn-cv">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/>
+          <polyline points="7 10 12 15 17 10"/>
+          <line x1="12" y1="15" x2="12" y2="3"/>
+        </svg>
+        Télécharger le CV
+      </a>
+    </div>
+  </section>
+
+  <div class="h-rule"></div>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <div class="contact-layout">
+      <div class="reveal-left">
+        <h2 class="contact-big">TRAVAILLONS<em>ENSEMBLE.</em></h2>
+        <p class="contact-intro">
+          Ouvert à des stages, alternances ou collaborations dans les domaines
+          des réseaux, de la cybersécurité et du développement. Basé à Lomé — disponible.
+        </p>
+        <div class="contact-links">
+          <a href="mailto:danielvodjogbe@gmail.com" class="contact-link">
+            <span class="c-icon">✉</span><span class="c-label">Email</span>
+            <span class="c-value">danielvodjogbe@gmail.com</span>
+          </a>
+          <a href="tel:+22872189794" class="contact-link">
+            <span class="c-icon">☎</span><span class="c-label">Tél</span>
+            <span class="c-value">+228 72 08 97 94</span>
+          </a>
+          <a href="https://www.linkedin.com/in/koffi-mensan-daniel-vodjogbe" target="_blank" rel="noopener" class="contact-link">
+            <span class="c-icon">in</span><span class="c-label">LinkedIn</span>
+            <span class="c-value">koffi-mensan-daniel-vodjogbe</span>
+          </a>
+          <div class="contact-link">
+            <span class="c-icon">⊕</span><span class="c-label">Lieu</span>
+            <span class="c-value">Sanguéra, Lomé — Togo 🇹🇬</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <form id="contact-form" class="contact-form">
+          <div class="form-row">
+            <label for="f-nom">Nom</label>
+            <input type="text" id="f-nom" placeholder="Votre nom complet" required autocomplete="name">
+          </div>
+          <div class="form-row">
+            <label for="f-email">Email</label>
+            <input type="email" id="f-email" placeholder="vous@exemple.com" required autocomplete="email">
+          </div>
+          <div class="form-row">
+            <label for="f-sujet">Sujet</label>
+            <input type="text" id="f-sujet" placeholder="Stage, collaboration, projet...">
+          </div>
+          <div class="form-row">
+            <label for="f-msg">Message</label>
+            <textarea id="f-msg" placeholder="Décrivez votre proposition..." required></textarea>
+          </div>
+          <div class="form-submit">
+            <button type="submit" class="btn-main">Envoyer <span class="arrow">↗</span></button>
+            <span id="form-ok">Message envoyé ✓</span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIGHTBOX -->
+  <div id="cert-lightbox" onclick="closeCert()">
+    <img id="cert-lightbox-img" alt="Certificat">
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <span class="footer-copy">© 2026 — Koffi Mensan Daniel Vodjogbe</span>
+    <span class="footer-flag">Conçu & développé avec passion · Lomé 🇹🇬</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
